@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12364b">
+  <meta name="description" content="Consulta de medicamentos endovenosos. Herramienta Digital EV de Juan Mora Castillo.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Medicamentos EV">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="icon" href="icon-192.png" type="image/png">
+  <link rel="stylesheet" href="app.css">
+  <title>Medicamentos EV · Herramienta Digital EV</title>
+</head>
+<body>
+  <a class="skip" href="#main">Ir al contenido</a>
+  <header class="app-header">
+    <a class="brand" href="#buscar" aria-label="Medicamentos EV, inicio"><img src="icon-192.png" alt="" width="42" height="42"><span><strong>Medicamentos <b>EV</b></strong><small>Herramienta Digital EV</small></span></a>
+    <div class="header-actions"><span id="connection" class="connection">Conectando</span><button id="install" class="icon-button" aria-label="Instalar aplicación" title="Instalar aplicación"></button></div>
+  </header>
+  <div id="demo-banner" class="demo-banner" hidden>Vista previa local · datos de demostración · sin envíos reales</div>
+  <main id="main" tabindex="-1"><div class="loading" role="status">Preparando la aplicación…</div></main>
+  <nav id="nav" class="bottom-nav" aria-label="Navegación principal" hidden></nav>
+  <dialog id="install-help" class="sheet"><div class="sheet-head"><h2>Instala Medicamentos EV</h2><button class="icon-button" id="close-install" aria-label="Cerrar instrucciones">×</button></div><p>Abre la herramienta directamente desde la pantalla de inicio de tu teléfono.</p><ol><li><strong>iPhone:</strong> en Safari, abre Compartir y elige “Agregar a pantalla de inicio”.</li><li><strong>Android:</strong> en Chrome, abre el menú y elige “Instalar aplicación” o “Agregar a pantalla principal”.</li></ol><p class="muted">La consulta requiere internet para comprobar si el administrador mantiene habilitado el acceso.</p></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <div id="update" class="update-banner" hidden><span>Hay una nueva versión disponible.</span><button id="apply-update">Actualizar</button></div>
+  <noscript>Activa JavaScript para usar la búsqueda y el registro.</noscript>
+  <script src="supabase.js"></script>
+  <script src="config.js"></script>
+  <script src="clinical.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
